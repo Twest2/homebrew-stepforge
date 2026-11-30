@@ -1,11 +1,11 @@
 cask "stepforge" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.8.0"
-  sha256 arm:   "b87ad3546e7980dd80563d8a72016ba8987020b64c98d713f31e45148e1ec838",
-         intel: "ccbc1e55e76589f9145e145a6852ee4b2019832e80466e0d6d3ce2107f2c0625"
+  version "1.8.1"
+  sha256 arm:   "2d47c70851b2b5527a8be0aa9591af72b7d33f8779336931472946be85238852",
+         intel: "913b75aac3055a7441295db3aa0ca90885d0b71f6d2ffc501a6a8c533b7b3286"
 
-  url "https://github.com/Twest2/StepForge/releases/download/v1.8.0/StepForge-#{version}-mac-#{arch}.dmg",
+  url "https://github.com/Twest2/StepForge/releases/download/v1.8.1/StepForge-#{version}-mac-#{arch}.dmg",
       verified: "github.com/Twest2/StepForge/"
   name "StepForge"
   desc "Record step-by-step guides with screenshots"
